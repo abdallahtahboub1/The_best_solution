@@ -1,489 +1,184 @@
 <!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>نقاء كلين | خدمات التعقيم وتنظيف الآبار والخزانات والمنازل في عمّان</title>
-    <!-- تحميل خط Cairo من Google Fonts -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
-    <!-- تحميل Tailwind CSS -->
-    <script src="https://cdn.tailwindcss.com"></script>
-    <script>
-        tailwind.config = {
-            theme: {
-                extend: {
-                    fontFamily: {
-                        cairo: ['Cairo', 'sans-serif'],
-                    },
-                    colors: {
-                        brand: {
-                            dark: '#0A2540',    // أزرق داكن موثوق
-                            primary: '#0284C7', // أزرق نقي
-                            teal: '#0D9488',    // فيروزي منعش
-                            light: '#F0F9FF',   // خلفية فاتحة جداً
-                        }
-                    }
-                }
-            }
-        }
-    </script>
-    <style>
-        html {
-            scroll-behavior: smooth;
-        }
-        body {
-            font-family: 'Cairo', sans-serif;
-        }
-        /* تأثير ناعم للزر العائم */
-        @keyframes pulse-soft {
-            0%, 100% { transform: scale(1); }
-            50% { transform: scale(1.06); }
-        }
-        .whatsapp-float {
-            animation: pulse-soft 2.5s infinite;
-        }
-    </style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>الحل الأفضل لخدمات التعقيم | The Best Solution For Sterilization Services</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    body { font-family: 'Cairo', sans-serif; }
+  </style>
 </head>
-<body class="bg-white text-slate-800 antialiased overflow-x-hidden">
+<body class="bg-stone-50 text-slate-800 antialiased">
 
-    <!-- شريط التنقل العلوي -->
-    <header class="sticky top-0 z-50 bg-white/95 backdrop-blur-md border-b border-slate-100 shadow-sm">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="flex items-center justify-between h-20">
-                <!-- الشعار -->
-                <a href="#home" class="flex items-center gap-3 group">
-                    <div class="w-11 h-11 rounded-2xl bg-gradient-to-br from-brand-primary to-brand-teal flex items-center justify-center text-white shadow-md group-hover:shadow-lg transition">
-                        <!-- أيقونة قطرة ماء ودرع تعقيم -->
-                        <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-                            <path stroke-linecap="round" stroke-linejoin="round" d="M12 3c-4.5 5.2-7 8.8-7 12a7 7 0 1014 0c0-3.2-2.5-6.8-7-12z"/>
-                            <path stroke-linecap="round" stroke-linejoin="round" d="M9 14l2 2 4-4"/>
-                        </svg>
-                    </div>
-                    <div>
-                        <span class="block text-xl font-extrabold text-brand-dark leading-tight">نقاء كلين</span>
-                        <span class="block text-xs font-semibold text-brand-teal">للتعقيم وتنقية المياه - عمّان</span>
-                    </div>
-                </a>
-
-                <!-- روابط سطح المكتب -->
-                <nav class="hidden md:flex items-center gap-8 text-sm font-bold text-slate-600">
-                    <a href="#home" class="hover:text-brand-primary transition">الرئيسية</a>
-                    <a href="#services" class="hover:text-brand-primary transition">خدماتنا</a>
-                    <a href="#why-us" class="hover:text-brand-primary transition">لماذا نحن؟</a>
-                    <a href="#booking" class="hover:text-brand-primary transition">احجز الآن</a>
-                </nav>
-
-                <!-- زر الحجز السريع -->
-                <div class="hidden md:flex items-center gap-3">
-                    <a href="#booking" class="px-5 py-2.5 rounded-xl bg-brand-dark text-white text-sm font-bold hover:bg-brand-primary transition shadow-md">
-                        اطلب عرض سعر
-                    </a>
-                </div>
-
-                <!-- زر القائمة للجوال -->
-                <button id="mobile-menu-btn" aria-label="فتح القائمة" class="md:hidden p-2 rounded-xl text-slate-700 hover:bg-slate-100 transition">
-                    <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-                        <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"/>
-                    </svg>
-                </button>
-            </div>
+  <!-- الشريط العلوي -->
+  <header class="bg-white/95 backdrop-blur-md shadow-sm sticky top-0 z-40 border-b border-emerald-100">
+    <div class="max-w-6xl mx-auto px-4 py-3 flex items-center justify-between gap-3">
+      <a href="#" class="flex items-center gap-3">
+        <img src="logo.jpg" alt="شعار الحل الأفضل لخدمات التعقيم"
+          onerror="this.style.display='none'; document.getElementById('logoFallback').classList.remove('hidden');"
+          class="w-12 h-12 rounded-full object-cover border-2 border-emerald-700 bg-black">
+        <div id="logoFallback" class="hidden w-12 h-12 rounded-full bg-emerald-800 text-amber-300 flex items-center justify-center font-extrabold text-lg border-2 border-amber-400">
+          BS
         </div>
-
-        <!-- قائمة الجوال المنسدلة -->
-        <div id="mobile-menu" class="hidden md:hidden bg-white border-t border-slate-100 px-4 pt-3 pb-5 space-y-2 shadow-lg">
-            <a href="#home" class="block px-4 py-2.5 rounded-xl font-bold text-slate-700 hover:bg-brand-light hover:text-brand-primary">الرئيسية</a>
-            <a href="#services" class="block px-4 py-2.5 rounded-xl font-bold text-slate-700 hover:bg-brand-light hover:text-brand-primary">خدماتنا</a>
-            <a href="#why-us" class="block px-4 py-2.5 rounded-xl font-bold text-slate-700 hover:bg-brand-light hover:text-brand-primary">لماذا نحن؟</a>
-            <a href="#booking" class="block px-4 py-2.5 rounded-xl font-bold bg-brand-primary text-white text-center">احجز خدمتك الآن</a>
+        <div>
+          <h1 class="text-base md:text-lg font-extrabold text-emerald-950 leading-tight">الحل الأفضل لخدمات التعقيم</h1>
+          <p class="text-[11px] text-emerald-700 font-semibold">The Best Solution For Sterilization Services</p>
         </div>
-    </header>
+      </a>
 
-    <!-- القسم الرئيسي (Hero Section) -->
-    <section id="home" class="relative bg-gradient-to-bl from-brand-dark via-[#0D3358] to-brand-teal text-white overflow-hidden">
-        <!-- أشكال زخرفية خلفية -->
-        <div class="absolute inset-0 opacity-10 pointer-events-none">
-            <div class="absolute -top-24 -left-24 w-96 h-96 rounded-full bg-cyan-300 blur-3xl"></div>
-            <div class="absolute bottom-0 right-10 w-80 h-80 rounded-full bg-teal-400 blur-3xl"></div>
+      <nav class="hidden md:flex items-center gap-6 text-sm font-bold text-slate-700">
+        <a href="#services" class="hover:text-emerald-700 transition">خدماتنا</a>
+        <a href="#training" class="hover:text-emerald-700 transition">التدريب والتعليم</a>
+        <a href="#booking" class="hover:text-emerald-700 transition">احجز موعداً</a>
+      </nav>
+
+      <a href="#booking" class="bg-emerald-800 hover:bg-emerald-900 text-white text-sm font-bold px-4 py-2.5 rounded-xl shadow-sm transition">
+        اطلب خدمة
+      </a>
+    </div>
+  </header>
+
+  <!-- القسم الرئيسي -->
+  <section class="relative bg-gradient-to-bl from-emerald-950 via-emerald-900 to-emerald-800 text-white py-16 md:py-20 px-4">
+    <div class="max-w-6xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+      <div class="lg:col-span-7 text-center lg:text-right">
+        <span class="inline-block bg-amber-400/15 border border-amber-300/40 text-amber-200 text-xs font-bold px-4 py-1.5 rounded-full mb-4">
+          الصحة والبيئة مسؤوليتنا • مواد صديقة للبيئة وتأثير عالٍ
+        </span>
+        <h2 class="text-3xl md:text-5xl font-extrabold leading-tight mb-5">
+          الحل الأفضل لخدمات التعقيم الشامل والتدريب
+        </h2>
+        <p class="text-emerald-100 text-base md:text-lg leading-relaxed mb-8">
+          تعقيم احترافي للأسطح، مياه الآبار، خزانات المياه، والبيوت والغرف، مع برامج تدريب وتعليم متخصصة بمعايير بيئية وصحية عالية.
+        </p>
+        <div class="flex flex-wrap justify-center lg:justify-start gap-3">
+          <a href="#booking" class="bg-amber-400 hover:bg-amber-300 text-emerald-950 font-extrabold px-7 py-3.5 rounded-xl shadow-lg transition">
+            احجز الآن
+          </a>
+          <a href="https://wa.me/962790000000" target="_blank" class="bg-emerald-600 hover:bg-emerald-500 text-white font-bold px-7 py-3.5 rounded-xl shadow-lg transition">
+            تواصل عبر واتساب
+          </a>
         </div>
+      </div>
 
-        <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 lg:py-28">
-            <div class="grid lg:grid-cols-2 gap-12 items-center">
-                <div class="space-y-6 text-center lg:text-right">
-                    <span class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white/15 backdrop-blur text-cyan-200 text-xs sm:text-sm font-bold border border-white/20">
-                        <span class="w-2 h-2 rounded-full bg-teal-300"></span>
-                        خدمة سريعة ومعتمدة في عمّان وكافة المحافظات
-                    </span>
-                    <h1 class="text-3xl sm:text-5xl font-extrabold leading-tight">
-                        بيئة صحية ومياه نقية <br>
-                        <span class="text-cyan-300">لبيتك وعائلتك</span>
-                    </h1>
-                    <p class="text-slate-200 text-base sm:text-lg leading-relaxed max-w-2xl mx-auto lg:mx-0">
-                        نقدم في <strong>نقاء كلين</strong> حلولاً متكاملة لتعقيم الأسطح، تنظيف وتعقيم مياه الآبار والخزانات، وتعقيم المنازل والغرف باستخدام مواد آمنة ومعتمدة عالمياً مع شهادة تعقيم موثقة.
-                    </p>
-                    <div class="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start pt-2">
-                        <a href="#booking" class="px-8 py-4 rounded-2xl bg-cyan-400 text-brand-dark font-extrabold text-base hover:bg-cyan-300 transition shadow-xl shadow-cyan-900/30">
-                            احجز موعدك الآن
-                        </a>
-                        <a href="#services" class="px-8 py-4 rounded-2xl bg-white/10 text-white font-bold text-base border border-white/25 hover:bg-white/20 transition backdrop-blur">
-                            استعرض خدماتنا
-                        </a>
-                    </div>
-                </div>
-
-                <!-- بطاقة ملخص الثقة -->
-                <div class="hidden lg:grid grid-cols-2 gap-5">
-                    <div class="bg-white/10 backdrop-blur-md border border-white/20 rounded-3xl p-6 space-y-2">
-                        <div class="text-3xl font-extrabold text-cyan-300">100%</div>
-                        <div class="font-bold text-white">مواد آمنة ومعتمدة</div>
-                        <p class="text-xs text-slate-200">مطابقة لاشتراطات مياه الشرب وآمنة على الأطفال والحيوانات الأليفة.</p>
-                    </div>
-                    <div class="bg-white/10 backdrop-blur-md border border-white/20 rounded-3xl p-6 space-y-2 translate-y-6">
-                        <div class="text-3xl font-extrabold text-teal-300">+1,500</div>
-                        <div class="font-bold text-white">عميل في عمّان</div>
-                        <p class="text-xs text-slate-200">منازل، فيلات، عمارات سكنية، ومؤسسات تثق بخدماتنا.</p>
-                    </div>
-                    <div class="bg-white/10 backdrop-blur-md border border-white/20 rounded-3xl p-6 space-y-2">
-                        <div class="text-3xl font-extrabold text-cyan-300">24 ساعة</div>
-                        <div class="font-bold text-white">استجابة سريعة</div>
-                        <p class="text-xs text-slate-200">فريق فني مجهز للوصول إليك في نفس اليوم عند الحاجة.</p>
-                    </div>
-                    <div class="bg-white/10 backdrop-blur-md border border-white/20 rounded-3xl p-6 space-y-2 translate-y-6">
-                        <div class="text-3xl font-extrabold text-teal-300">شهادة</div>
-                        <div class="font-bold text-white">ضمان وتعقيم موثق</div>
-                        <p class="text-xs text-slate-200">نصلك تقرير وشهادة بعد إتمام تنظيف وتعقيم الآبار والخزانات.</p>
-                    </div>
-                </div>
-            </div>
+      <div class="lg:col-span-5 flex justify-center">
+        <div class="bg-black/60 p-4 rounded-3xl border border-amber-300/30 shadow-2xl max-w-xs w-full">
+          <img src="logo.jpg" alt="الحل الأفضل لخدمات التعقيم"
+            onerror="this.parentElement.innerHTML='<div class=\'p-8 text-center text-amber-200 text-sm\'>ارفع صورة الشعار إلى المستودع باسم <b>logo.jpg</b> لتظهر هنا</div>';"
+            class="w-full h-auto rounded-2xl object-contain">
         </div>
-    </section>
+      </div>
+    </div>
+  </section>
 
-    <!-- قسم الخدمات الأساسية -->
-    <section id="services" class="py-20 bg-brand-light">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="text-center max-w-2xl mx-auto mb-14 space-y-3">
-                <span class="text-brand-teal font-bold text-sm">ماذا نقدم؟</span>
-                <h2 class="text-3xl sm:text-4xl font-extrabold text-brand-dark">خدماتنا المتخصصة في التعقيم والتنظيف</h2>
-                <p class="text-slate-600 text-sm sm:text-base">باقة شاملة تغطي جميع احتياجاتك في مكان واحد وبأعلى معايير الجودة والنظافة.</p>
-            </div>
+  <!-- الخدمات -->
+  <section id="services" class="max-w-6xl mx-auto px-4 py-16">
+    <div class="text-center mb-12">
+      <h3 class="text-3xl font-extrabold text-emerald-950 mb-2">خدمات التعقيم</h3>
+      <p class="text-slate-600">تغطية متكاملة للمياه والأسطح والمساكن بمواد آمنة ومعتمدة</p>
+    </div>
 
-            <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
-                <!-- الخدمة 1: تعقيم الأسطح -->
-                <div class="bg-white rounded-3xl p-7 shadow-sm border border-slate-100 hover:shadow-xl hover:-translate-y-1 transition duration-300 flex flex-col justify-between">
-                    <div>
-                        <div class="w-14 h-14 rounded-2xl bg-sky-100 text-brand-primary flex items-center justify-center mb-5">
-                            <svg class="w-7 h-7" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-                                <path stroke-linecap="round" stroke-linejoin="round" d="M3 12l9-9 9 9M4 10v10a1 1 0 001 1h5v-6h4v6h5a1 1 0 001-1V10"/>
-                            </svg>
-                        </div>
-                        <h3 class="text-xl font-extrabold text-brand-dark mb-3">تعقيم الأسطح</h3>
-                        <p class="text-slate-600 text-sm leading-relaxed">
-                            تنظيف عميق وتعقيم للأسطح الخارجية، الممرات، والمداخل لإزالة الطحالب، البكتيريا، والأتربة المتراكمة باستخدام أجهزة ضغط حديثة.
-                        </p>
-                    </div>
-                    <button onclick="selectService('تعقيم الأسطح')" class="mt-6 w-full py-2.5 rounded-xl bg-slate-50 text-brand-primary font-bold text-sm hover:bg-brand-primary hover:text-white transition">
-                        اطلب هذه الخدمة
-                    </button>
-                </div>
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+      <div class="bg-white rounded-2xl p-6 border border-emerald-100 shadow-sm">
+        <div class="text-2xl mb-3">🏠</div>
+        <h4 class="text-lg font-bold text-emerald-950 mb-2">تعقيم الأسطح</h4>
+        <p class="text-sm text-slate-600 leading-relaxed">إزالة الرواسب والطحالب وتعقيم الأسطح الخارجية والمباني بمواد صديقة للبيئة.</p>
+      </div>
+      <div class="bg-white rounded-2xl p-6 border border-emerald-100 shadow-sm">
+        <div class="text-2xl mb-3">💧</div>
+        <h4 class="text-lg font-bold text-emerald-950 mb-2">مياه الآبار</h4>
+        <p class="text-sm text-slate-600 leading-relaxed">تنظيف وتعقيم آبار المياه الأرضية ومعالجتها بمعايير سلامة مياه الشرب.</p>
+      </div>
+      <div class="bg-white rounded-2xl p-6 border border-emerald-100 shadow-sm">
+        <div class="text-2xl mb-3">🛢️</div>
+        <h4 class="text-lg font-bold text-emerald-950 mb-2">خزانات المياه</h4>
+        <p class="text-sm text-slate-600 leading-relaxed">غسيل وتعقيم الخزانات العلوية والأرضية مع فحص النظافة قبل إعادة التعبئة.</p>
+      </div>
+      <div class="bg-white rounded-2xl p-6 border border-emerald-100 shadow-sm">
+        <div class="text-2xl mb-3">🛋️</div>
+        <h4 class="text-lg font-bold text-emerald-950 mb-2">البيوت والغرف</h4>
+        <p class="text-sm text-slate-600 leading-relaxed">تعقيم شامل للمنازل والغرف والمرافق بتأثير عالٍ دون روائح خانقة.</p>
+      </div>
+    </div>
+  </section>
 
-                <!-- الخدمة 2: تنظيف وتعقيم مياه الآبار -->
-                <div class="bg-white rounded-3xl p-7 shadow-sm border border-slate-100 hover:shadow-xl hover:-translate-y-1 transition duration-300 flex flex-col justify-between">
-                    <div>
-                        <div class="w-14 h-14 rounded-2xl bg-teal-100 text-brand-teal flex items-center justify-center mb-5">
-                            <svg class="w-7 h-7" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-                                <path stroke-linecap="round" stroke-linejoin="round" d="M12 2.69l5.66 5.66a8 8 0 11-11.31 0z"/>
-                            </svg>
-                        </div>
-                        <h3 class="text-xl font-extrabold text-brand-dark mb-3">تنظيف وتعقيم مياه الآبار</h3>
-                        <p class="text-slate-600 text-sm leading-relaxed">
-                            سحب الرواسب والأطيان من آبار المياه، غسل الجدران الداخلية، ومعالجة المياه وتعقيمها بمواد آمنة وصالحة للشرب وفق المعايير الصحية.
-                        </p>
-                    </div>
-                    <button onclick="selectService('تنظيف وتعقيم مياه الآبار')" class="mt-6 w-full py-2.5 rounded-xl bg-slate-50 text-brand-teal font-bold text-sm hover:bg-brand-teal hover:text-white transition">
-                        اطلب هذه الخدمة
-                    </button>
-                </div>
+  <!-- التدريب والتعليم -->
+  <section id="training" class="bg-emerald-50/70 border-y border-emerald-100 py-14 px-4">
+    <div class="max-w-5xl mx-auto flex flex-col md:flex-row items-center justify-between gap-6">
+      <div>
+        <span class="text-xs font-extrabold text-emerald-800 bg-emerald-200/70 px-3 py-1 rounded-full">قسم خاص</span>
+        <h3 class="text-2xl font-extrabold text-emerald-950 mt-3 mb-2">خدمات التدريب والتعليم</h3>
+        <p class="text-slate-700 text-sm md:text-base leading-relaxed">
+          دورات وإرشادات عملية في بروتوكولات التعقيم، السلامة المهنية، والاستخدام الآمن للمواد الصديقة للبيئة للفرق والمنشآت.
+        </p>
+      </div>
+      <a href="#booking" class="shrink-0 bg-emerald-900 hover:bg-emerald-950 text-white font-bold px-6 py-3 rounded-xl transition">
+        طلب برنامج تدريبي
+      </a>
+    </div>
+  </section>
 
-                <!-- الخدمة 3: تنظيف وتعقيم خزانات المياه -->
-                <div class="bg-white rounded-3xl p-7 shadow-sm border border-slate-100 hover:shadow-xl hover:-translate-y-1 transition duration-300 flex flex-col justify-between">
-                    <div>
-                        <div class="w-14 h-14 rounded-2xl bg-cyan-100 text-cyan-700 flex items-center justify-center mb-5">
-                            <svg class="w-7 h-7" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-                                <rect x="4" y="4" width="16" height="16" rx="3"/>
-                                <path stroke-linecap="round" stroke-linejoin="round" d="M4 13c2.5-1.5 5 1.5 8 0s5.5 1.5 8 0"/>
-                            </svg>
-                        </div>
-                        <h3 class="text-xl font-extrabold text-brand-dark mb-3">تنظيف وتعقيم خزانات المياه</h3>
-                        <p class="text-slate-600 text-sm leading-relaxed">
-                            خدمة شاملة للخزانات السطحية والأرضية (الفيبرجلاس والخرسانة) تشمل التفريغ، الفرك الميكانيكي، والتعقيم بالبخار أو الكلور الآمن.
-                        </p>
-                    </div>
-                    <button onclick="selectService('تنظيف وتعقيم خزانات المياه')" class="mt-6 w-full py-2.5 rounded-xl bg-slate-50 text-cyan-700 font-bold text-sm hover:bg-cyan-700 hover:text-white transition">
-                        اطلب هذه الخدمة
-                    </button>
-                </div>
+  <!-- نموذج الحجز -->
+  <section id="booking" class="max-w-3xl mx-auto px-4 py-16">
+    <div class="bg-white rounded-3xl p-8 border border-emerald-100 shadow-sm">
+      <h3 class="text-2xl font-extrabold text-emerald-950 text-center mb-2">احجز خدمة أو تدريباً</h3>
+      <p class="text-sm text-slate-600 text-center mb-7">سيتم إرسال تفاصيل الطلب مباشرة عبر واتساب</p>
 
-                <!-- الخدمة 4: تعقيم البيوت والغرف -->
-                <div class="bg-white rounded-3xl p-7 shadow-sm border border-slate-100 hover:shadow-xl hover:-translate-y-1 transition duration-300 flex flex-col justify-between">
-                    <div>
-                        <div class="w-14 h-14 rounded-2xl bg-indigo-100 text-indigo-700 flex items-center justify-center mb-5">
-                            <svg class="w-7 h-7" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-                                <path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/>
-                            </svg>
-                        </div>
-                        <h3 class="text-xl font-extrabold text-brand-dark mb-3">تعقيم البيوت والغرف</h3>
-                        <p class="text-slate-600 text-sm leading-relaxed">
-                            تعقيم شامل للمنازل، الشقق، غرف النوم، المطابخ، والحمامات بالضباب البارد (Fogging) للقضاء على الجراثيم والفيروسات والروائح الكريهة.
-                        </p>
-                    </div>
-                    <button onclick="selectService('تعقيم البيوت والغرف')" class="mt-6 w-full py-2.5 rounded-xl bg-slate-50 text-indigo-700 font-bold text-sm hover:bg-indigo-700 hover:text-white transition">
-                        اطلب هذه الخدمة
-                    </button>
-                </div>
-            </div>
+      <form id="bookingForm" class="space-y-4">
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+          <input type="text" id="name" required placeholder="الاسم الكامل"
+            class="w-full rounded-xl border border-slate-200 px-4 py-3 text-sm focus:outline-none focus:ring-2 focus:ring-emerald-600">
+          <input type="tel" id="phone" required placeholder="رقم الهاتف"
+            class="w-full rounded-xl border border-slate-200 px-4 py-3 text-sm focus:outline-none focus:ring-2 focus:ring-emerald-600">
         </div>
-    </section>
-
-    <!-- قسم لماذا تختارنا؟ -->
-    <section id="why-us" class="py-20 bg-white">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="text-center max-w-2xl mx-auto mb-14 space-y-3">
-                <span class="text-brand-primary font-bold text-sm">معاييرنا</span>
-                <h2 class="text-3xl sm:text-4xl font-extrabold text-brand-dark">لماذا تختار نقاء كلين؟</h2>
-                <p class="text-slate-600 text-sm sm:text-base">نلتزم بأدق إجراءات السلامة المهنية والصحية لنضمن لك نتيجة تدوم طويلاً.</p>
-            </div>
-
-            <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-8">
-                <div class="text-center p-6 rounded-3xl bg-slate-50 border border-slate-100">
-                    <div class="w-16 h-16 mx-auto rounded-2xl bg-brand-primary/10 text-brand-primary flex items-center justify-center mb-4">
-                        <svg class="w-8 h-8" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-                            <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/>
-                        </svg>
-                    </div>
-                    <h3 class="font-extrabold text-brand-dark text-lg mb-2">مواد آمنة ومعتمدة</h3>
-                    <p class="text-slate-600 text-sm">نستخدم معقمات مرخصة وآمنة على مياه الشرب، الأطفال، وكبار السن بدون روائح ضارة.</p>
-                </div>
-
-                <div class="text-center p-6 rounded-3xl bg-slate-50 border border-slate-100">
-                    <div class="w-16 h-16 mx-auto rounded-2xl bg-brand-teal/10 text-brand-teal flex items-center justify-center mb-4">
-                        <svg class="w-8 h-8" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-                            <path stroke-linecap="round" stroke-linejoin="round" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0z"/>
-                        </svg>
-                    </div>
-                    <h3 class="font-extrabold text-brand-dark text-lg mb-2">كادر فني مدرب</h3>
-                    <p class="text-slate-600 text-sm">فنيون مختصون ومجهزون بمعدات حديثة وأدوات وقاية شخصية لضمان تنفيذ دقيق.</p>
-                </div>
-
-                <div class="text-center p-6 rounded-3xl bg-slate-50 border border-slate-100">
-                    <div class="w-16 h-16 mx-auto rounded-2xl bg-cyan-500/10 text-cyan-700 flex items-center justify-center mb-4">
-                        <svg class="w-8 h-8" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-                            <path stroke-linecap="round" stroke-linejoin="round" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/>
-                        </svg>
-                    </div>
-                    <h3 class="font-extrabold text-brand-dark text-lg mb-2">شهادة تعقيم موثقة</h3>
-                    <p class="text-slate-600 text-sm">إصدار شهادة تعقيم رسمية بعد تنظيف الآبار والخزانات لضمان الشفافية والجودة.</p>
-                </div>
-
-                <div class="text-center p-6 rounded-3xl bg-slate-50 border border-slate-100">
-                    <div class="w-16 h-16 mx-auto rounded-2xl bg-indigo-500/10 text-indigo-700 flex items-center justify-center mb-4">
-                        <svg class="w-8 h-8" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-                            <path stroke-linecap="round" stroke-linejoin="round" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/>
-                        </svg>
-                    </div>
-                    <h3 class="font-extrabold text-brand-dark text-lg mb-2">سرعة في التنفيذ</h3>
-                    <p class="text-slate-600 text-sm">مواعيد مرنة وتغطية سريعة لمناطق عمّان كافة مع التزام تام بالوقت المحدد.</p>
-                </div>
-            </div>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+          <select id="service" required
+            class="w-full rounded-xl border border-slate-200 px-4 py-3 text-sm bg-white focus:outline-none focus:ring-2 focus:ring-emerald-600">
+            <option value="تعقيم الأسطح">تعقيم الأسطح</option>
+            <option value="تعقيم مياه الآبار">تعقيم مياه الآبار</option>
+            <option value="تعقيم خزانات المياه">تعقيم خزانات المياه</option>
+            <option value="تعقيم البيوت والغرف">تعقيم البيوت والغرف</option>
+            <option value="خدمات التدريب والتعليم">خدمات التدريب والتعليم</option>
+            <option value="باقة شاملة">باقة شاملة</option>
+          </select>
+          <input type="text" id="area" required placeholder="المنطقة / المدينة"
+            class="w-full rounded-xl border border-slate-200 px-4 py-3 text-sm focus:outline-none focus:ring-2 focus:ring-emerald-600">
         </div>
-    </section>
+        <textarea id="notes" rows="3" placeholder="تفاصيل إضافية (الحجم، عدد الغرف، أو الموعد)"
+          class="w-full rounded-xl border border-slate-200 px-4 py-3 text-sm focus:outline-none focus:ring-2 focus:ring-emerald-600"></textarea>
+        <button type="submit" class="w-full bg-emerald-800 hover:bg-emerald-900 text-white font-bold py-3.5 rounded-xl transition">
+          إرسال الطلب عبر واتساب
+        </button>
+      </form>
+    </div>
+  </section>
 
-    <!-- قسم نموذج الحجز / طلب عرض السعر -->
-    <section id="booking" class="py-20 bg-gradient-to-b from-brand-light to-white">
-        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="bg-white rounded-3xl shadow-xl border border-slate-100 p-6 sm:p-10 lg:p-12">
-                <div class="text-center mb-8 space-y-2">
-                    <span class="text-brand-teal font-bold text-sm">احجز بسهولة</span>
-                    <h2 class="text-2xl sm:text-3xl font-extrabold text-brand-dark">اطلب خدمة أو عرض سعر مجاني</h2>
-                    <p class="text-slate-500 text-sm">املأ البيانات التالية وسيتواصل معك فريقنا لتأكيد الموعد والتفاصيل.</p>
-                </div>
+  <!-- التذييل -->
+  <footer class="bg-emerald-950 text-emerald-100 py-8 px-4 text-center">
+    <p class="font-bold text-white">الحل الأفضل لخدمات التعقيم • The Best Solution For Sterilization Services</p>
+    <p class="text-xs text-emerald-300 mt-1">نستخدم مواد صديقة للبيئة - تأثير عالٍ، وخدمات التدريب والتعليم</p>
+  </footer>
 
-                <!-- رسالة التأكيد (مخفية افتراضياً) -->
-                <div id="confirmation-box" class="hidden mb-6 p-5 rounded-2xl bg-teal-50 border border-teal-200 text-teal-900">
-                    <div class="flex items-start gap-3">
-                        <svg class="w-6 h-6 text-brand-teal shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-                            <path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/>
-                        </svg>
-                        <div>
-                            <h4 class="font-extrabold text-base mb-1">تم استلام طلبك بنجاح!</h4>
-                            <p id="confirmation-text" class="text-sm leading-relaxed"></p>
-                        </div>
-                    </div>
-                </div>
+  <script>
+    document.getElementById('bookingForm').addEventListener('submit', function(e) {
+      e.preventDefault();
+      const name = document.getElementById('name').value.trim();
+      const phone = document.getElementById('phone').value.trim();
+      const service = document.getElementById('service').value;
+      const area = document.getElementById('area').value.trim();
+      const notes = document.getElementById('notes').value.trim();
 
-                <form id="booking-form" class="space-y-5">
-                    <div class="grid sm:grid-cols-2 gap-5">
-                        <!-- نوع الخدمة -->
-                        <div>
-                            <label for="service-type" class="block text-sm font-bold text-slate-700 mb-2">نوع الخدمة المطلوبة *</label>
-                            <select id="service-type" required class="w-full px-4 py-3 rounded-xl border border-slate-200 bg-slate-50 focus:bg-white focus:border-brand-primary focus:ring-2 focus:ring-brand-primary/20 outline-none transition">
-                                <option value="تعقيم الأسطح">تعقيم الأسطح</option>
-                                <option value="تنظيف وتعقيم مياه الآبار">تنظيف وتعقيم مياه الآبار</option>
-                                <option value="تنظيف وتعقيم خزانات المياه">تنظيف وتعقيم خزانات المياه</option>
-                                <option value="تعقيم البيوت والغرف">تعقيم البيوت والغرف</option>
-                                <option value="باقة شاملة (أكثر من خدمة)">باقة شاملة (أكثر من خدمة)</option>
-                            </select>
-                        </div>
+      const text = `مرحباً، طلب من موقع الحل الأفضل لخدمات التعقيم:%0A` +
+        `الاسم: ${encodeURIComponent(name)}%0A` +
+        `الهاتف: ${encodeURIComponent(phone)}%0A` +
+        `الخدمة: ${encodeURIComponent(service)}%0A` +
+        `المنطقة: ${encodeURIComponent(area)}%0A` +
+        (notes ? `ملاحظات: ${encodeURIComponent(notes)}` : '');
 
-                        <!-- المنطقة / المدينة -->
-                        <div>
-                            <label for="area" class="block text-sm font-bold text-slate-700 mb-2">المنطقة / المدينة *</label>
-                            <input type="text" id="area" required placeholder="مثال: عمّان - العبدلي / تلاع العلي" class="w-full px-4 py-3 rounded-xl border border-slate-200 bg-slate-50 focus:bg-white focus:border-brand-primary focus:ring-2 focus:ring-brand-primary/20 outline-none transition">
-                        </div>
-                    </div>
-
-                    <div class="grid sm:grid-cols-2 gap-5">
-                        <!-- رقم الهاتف -->
-                        <div>
-                            <label for="phone" class="block text-sm font-bold text-slate-700 mb-2">رقم الهاتف *</label>
-                            <input type="tel" id="phone" required placeholder="079XXXXXXX" dir="ltr" class="w-full text-right px-4 py-3 rounded-xl border border-slate-200 bg-slate-50 focus:bg-white focus:border-brand-primary focus:ring-2 focus:ring-brand-primary/20 outline-none transition">
-                        </div>
-
-                        <!-- التاريخ المفضل -->
-                        <div>
-                            <label for="preferred-date" class="block text-sm font-bold text-slate-700 mb-2">التاريخ المفضل *</label>
-                            <input type="date" id="preferred-date" required class="w-full px-4 py-3 rounded-xl border border-slate-200 bg-slate-50 focus:bg-white focus:border-brand-primary focus:ring-2 focus:ring-brand-primary/20 outline-none transition">
-                        </div>
-                    </div>
-
-                    <!-- ملاحظات إضافية -->
-                    <div>
-                        <label for="notes" class="block text-sm font-bold text-slate-700 mb-2">ملاحظات إضافية (اختياري)</label>
-                        <textarea id="notes" rows="3" placeholder="مثال: حجم الخزان أو عدد الغرف أو أي تفاصيل تساعدنا في التسعير..." class="w-full px-4 py-3 rounded-xl border border-slate-200 bg-slate-50 focus:bg-white focus:border-brand-primary focus:ring-2 focus:ring-brand-primary/20 outline-none transition"></textarea>
-                    </div>
-
-                    <button type="submit" class="w-full py-4 rounded-2xl bg-gradient-to-l from-brand-primary to-brand-teal text-white font-extrabold text-base hover:opacity-95 transition shadow-lg shadow-sky-200">
-                        تأكيد طلب الحجز / عرض السعر
-                    </button>
-                </form>
-            </div>
-        </div>
-    </section>
-
-    <!-- التذييل (Footer) -->
-    <footer class="bg-brand-dark text-slate-300 pt-14 pb-8">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-10 pb-10 border-b border-white/10">
-                <!-- عن الشركة -->
-                <div class="space-y-4">
-                    <div class="flex items-center gap-3">
-                        <div class="w-10 h-10 rounded-xl bg-brand-teal flex items-center justify-center text-white">
-                            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-                                <path stroke-linecap="round" stroke-linejoin="round" d="M12 3c-4.5 5.2-7 8.8-7 12a7 7 0 1014 0c0-3.2-2.5-6.8-7-12z"/>
-                            </svg>
-                        </div>
-                        <span class="text-xl font-extrabold text-white">نقاء كلين</span>
-                    </div>
-                    <p class="text-sm leading-relaxed text-slate-400">
-                        شركة متخصصة في خدمات تعقيم الأسطح، تنظيف وتعقيم مياه الآبار والخزانات، وتعقيم المنازل والغرف في عمّان والأردن بأعلى معايير الجودة.
-                    </p>
-                </div>
-
-                <!-- روابط سريعة -->
-                <div>
-                    <h4 class="text-white font-bold mb-4">روابط سريعة</h4>
-                    <ul class="space-y-2.5 text-sm">
-                        <li><a href="#home" class="hover:text-cyan-300 transition">الرئيسية</a></li>
-                        <li><a href="#services" class="hover:text-cyan-300 transition">خدماتنا</a></li>
-                        <li><a href="#why-us" class="hover:text-cyan-300 transition">لماذا نحن؟</a></li>
-                        <li><a href="#booking" class="hover:text-cyan-300 transition">احجز موعدك</a></li>
-                    </ul>
-                </div>
-
-                <!-- معلومات التواصل -->
-                <div>
-                    <h4 class="text-white font-bold mb-4">تواصل معنا</h4>
-                    <ul class="space-y-3 text-sm">
-                        <li class="flex items-center gap-2.5">
-                            <span class="text-cyan-300">📍</span>
-                            <span>عمّان، الأردن (خدمة لجميع المناطق)</span>
-                        </li>
-                        <li class="flex items-center gap-2.5">
-                            <span class="text-cyan-300">📞</span>
-                            <span dir="ltr">+962 79 000 0000</span>
-                        </li>
-                        <li class="flex items-center gap-2.5">
-                            <span class="text-cyan-300">✉️</span>
-                            <span>info@naqaaclean.jo</span>
-                        </li>
-                        <li class="flex items-center gap-2.5">
-                            <span class="text-cyan-300">⏰</span>
-                            <span>متاحون يومياً: 8:00 ص – 10:00 م</span>
-                        </li>
-                    </ul>
-                </div>
-            </div>
-
-            <div class="pt-6 text-center text-xs text-slate-400">
-                © 2026 نقاء كلين (Naqaa Clean). جميع الحقوق محفوظة.
-            </div>
-        </div>
-    </footer>
-
-    <!-- زر واتساب عائم -->
-    <a href="https://wa.me/962790000000?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%86%D9%82%D8%A7%D8%A1%20%D9%83%D9%84%D9%8A%D9%86%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D8%A8%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D8%AE%D8%AF%D9%85%D8%A7%D8%AA%20%D8%A7%D9%84%D8%AA%D8%B9%D9%82%D9%8A%D9%85"
-       target="_blank"
-       rel="noopener noreferrer"
-       aria-label="تواصل عبر واتساب"
-       class="whatsapp-float fixed bottom-6 left-6 z-50 w-14 h-14 rounded-full bg-[#25D366] text-white flex items-center justify-center shadow-2xl hover:bg-[#1ebe5d] transition">
-        <svg class="w-8 h-8 fill-current" viewBox="0 0 24 24">
-            <path d="M20.52 3.48A11.86 11.86 0 0012.06 0C5.46 0 .1 5.36.1 11.96c0 2.1.55 4.16 1.6 5.97L0 24l6.23-1.63a11.93 11.93 0 005.83 1.49h.01c6.6 0 11.96-5.36 11.96-11.96 0-3.2-1.25-6.2-3.51-8.42zM12.07 21.8h-.01a9.86 9.86 0 01-5.03-1.38l-.36-.21-3.7.97.99-3.6-.23-.37a9.85 9.85 0 01-1.51-5.25c0-5.44 4.43-9.87 9.87-9.87 2.63 0 5.11 1.03 6.97 2.89a9.8 9.8 0 012.89 6.98c0 5.44-4.43 9.84-9.88 9.84zm5.41-7.4c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.49 0 1.47 1.07 2.89 1.22 3.09.15.2 2.11 3.22 5.11 4.52.71.31 1.27.49 1.7.63.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.42.25-.7.25-1.3.17-1.42-.07-.12-.27-.2-.57-.35z"/>
-        </svg>
-    </a>
-
-    <!-- سكربت التفاعل -->
-    <script>
-        // التحكم بقائمة الجوال
-        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
-        const mobileMenu = document.getElementById('mobile-menu');
-        mobileMenuBtn.addEventListener('click', () => {
-            mobileMenu.classList.toggle('hidden');
-        });
-
-        // إغلاق قائمة الجوال عند الضغط على رابط
-        mobileMenu.querySelectorAll('a').forEach(link => {
-            link.addEventListener('click', () => mobileMenu.classList.add('hidden'));
-        });
-
-        // اختيار الخدمة تلقائياً عند الضغط على زر "اطلب هذه الخدمة"
-        function selectService(serviceName) {
-            const select = document.getElementById('service-type');
-            select.value = serviceName;
-            document.getElementById('booking').scrollIntoView({ behavior: 'smooth' });
-        }
-
-        // معالجة نموذج الحجز وعرض رسالة التأكيد
-        const form = document.getElementById('booking-form');
-        const confirmationBox = document.getElementById('confirmation-box');
-        const confirmationText = document.getElementById('confirmation-text');
-
-        form.addEventListener('submit', function(e) {
-            e.preventDefault();
-            try {
-                const service = document.getElementById('service-type').value;
-                const area = document.getElementById('area').value.trim();
-                const phone = document.getElementById('phone').value.trim();
-                const date = document.getElementById('preferred-date').value;
-
-                confirmationText.textContent = `شكراً لتواصلك مع نقاء كلين! تم تسجيل طلبك لخدمة "${service}" في منطقة "${area}" بتاريخ ${date}. سنتصل بك على الرقم ${phone} خلال وقت قصير لتأكيد الموعد.`;
-                confirmationBox.classList.remove('hidden');
-                confirmationBox.scrollIntoView({ behavior: 'smooth', block: 'center' });
-                form.reset();
-            } catch (err) {
-                confirmationText.textContent = 'حدث خطأ أثناء إرسال الطلب، يرجى المحاولة مرة أخرى.';
-                confirmationBox.classList.remove('hidden');
-            }
-        });
-    </script>
+      window.open(`https://wa.me/962790000000?text=${text}`, '_blank');
+    });
+  </script>
 </body>
 </html>
