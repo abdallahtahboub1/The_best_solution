@@ -7,7 +7,7 @@
   <script src="https://cdn.tailwindcss.com"></script>
   <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
   <style>
-    body { font-family: 'Cairo', sans-serif; }
+    body { font-family: 'Cairo', sans-serif; scroll-behavior: smooth; }
   </style>
 </head>
 <body class="bg-stone-50 text-slate-800 antialiased">
@@ -28,10 +28,12 @@
         </div>
       </a>
 
-      <nav class="hidden md:flex items-center gap-6 text-sm font-bold text-slate-700">
+      <nav class="hidden lg:flex items-center gap-5 text-sm font-bold text-slate-700">
+        <a href="#gm" class="hover:text-emerald-700 transition">كلمة المدير</a>
+        <a href="#about" class="hover:text-emerald-700 transition">من نحن</a>
         <a href="#services" class="hover:text-emerald-700 transition">خدماتنا</a>
-        <a href="#training" class="hover:text-emerald-700 transition">التدريب والتعليم</a>
-        <a href="#booking" class="hover:text-emerald-700 transition">احجز موعداً</a>
+        <a href="#sectors" class="hover:text-emerald-700 transition">القطاعات</a>
+        <a href="#booking" class="hover:text-emerald-700 transition">تواصل معنا</a>
       </nav>
 
       <a href="#booking" class="bg-emerald-800 hover:bg-emerald-900 text-white text-sm font-bold px-4 py-2.5 rounded-xl shadow-sm transition">
@@ -48,10 +50,10 @@
           الصحة والبيئة مسؤوليتنا • مواد صديقة للبيئة وتأثير عالٍ
         </span>
         <h2 class="text-3xl md:text-5xl font-extrabold leading-tight mb-5">
-          الحل الأفضل لخدمات التعقيم الشامل والتدريب
+          الحل الأفضل لخدمات التعقيم الشامل ومعالجة الأنظمة المائية
         </h2>
         <p class="text-emerald-100 text-base md:text-lg leading-relaxed mb-8">
-          تعقيم احترافي للأسطح، مياه الآبار، خزانات المياه، والبيوت والغرف، مع برامج تدريب وتعليم متخصصة بمعايير بيئية وصحية عالية.
+          شريكك المتخصص في الأردن لحلول التعقيم البيئي، مكافحة العدوى، معالجة الأنظمة المائية، والاستشارات والتدريب وفق أعلى المعايير المحلية والدولية.
         </p>
         <div class="flex flex-wrap justify-center lg:justify-start gap-3">
           <a href="#booking" class="bg-amber-400 hover:bg-amber-300 text-emerald-950 font-extrabold px-7 py-3.5 rounded-xl shadow-lg transition">
@@ -73,58 +75,215 @@
     </div>
   </section>
 
-  <!-- الخدمات -->
-  <section id="services" class="max-w-6xl mx-auto px-4 py-16">
-    <div class="text-center mb-12">
-      <h3 class="text-3xl font-extrabold text-emerald-950 mb-2">خدمات التعقيم</h3>
-      <p class="text-slate-600">تغطية متكاملة للمياه والأسطح والمساكن بمواد آمنة ومعتمدة</p>
-    </div>
-
-    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
-      <div class="bg-white rounded-2xl p-6 border border-emerald-100 shadow-sm">
-        <div class="text-2xl mb-3">🏠</div>
-        <h4 class="text-lg font-bold text-emerald-950 mb-2">تعقيم الأسطح</h4>
-        <p class="text-sm text-slate-600 leading-relaxed">إزالة الرواسب والطحالب وتعقيم الأسطح الخارجية والمباني بمواد صديقة للبيئة.</p>
-      </div>
-      <div class="bg-white rounded-2xl p-6 border border-emerald-100 shadow-sm">
-        <div class="text-2xl mb-3">💧</div>
-        <h4 class="text-lg font-bold text-emerald-950 mb-2">مياه الآبار</h4>
-        <p class="text-sm text-slate-600 leading-relaxed">تنظيف وتعقيم آبار المياه الأرضية ومعالجتها بمعايير سلامة مياه الشرب.</p>
-      </div>
-      <div class="bg-white rounded-2xl p-6 border border-emerald-100 shadow-sm">
-        <div class="text-2xl mb-3">🛢️</div>
-        <h4 class="text-lg font-bold text-emerald-950 mb-2">خزانات المياه</h4>
-        <p class="text-sm text-slate-600 leading-relaxed">غسيل وتعقيم الخزانات العلوية والأرضية مع فحص النظافة قبل إعادة التعبئة.</p>
-      </div>
-      <div class="bg-white rounded-2xl p-6 border border-emerald-100 shadow-sm">
-        <div class="text-2xl mb-3">🛋️</div>
-        <h4 class="text-lg font-bold text-emerald-950 mb-2">البيوت والغرف</h4>
-        <p class="text-sm text-slate-600 leading-relaxed">تعقيم شامل للمنازل والغرف والمرافق بتأثير عالٍ دون روائح خانقة.</p>
-      </div>
+  <!-- كلمة المدير العام -->
+  <section id="gm" class="max-w-5xl mx-auto px-4 py-16">
+    <div class="bg-white rounded-3xl p-8 md:p-10 border border-emerald-100 shadow-sm">
+      <span class="inline-block text-xs font-extrabold text-emerald-800 bg-emerald-100 px-3 py-1 rounded-full mb-3">
+        كلمة المدير العام
+      </span>
+      <p class="text-slate-700 text-base md:text-lg leading-loose">
+        يسعدنا أن نقدم شركة <strong>الحل الأفضل لخدمات التعقيم</strong> كشريك متخصص في حلول التعقيم البيئي ومعالجة الأنظمة المائية ومكافحة العدوى، مستندين إلى خبرات عملية طويلة في مجالات التعقيم المركزي وضبط العدوى والتعليم والتدريب والاستشارات الهندسية والصحة العامة والصحة البيئية، مع الالتزام بأعلى معايير الجودة ضمن فريق عمل يعمل على تحليل وتقييم الوضع الحالي ومعرفة الأخطاء وتصحيحها ضمن أعلى المعايير.
+      </p>
     </div>
   </section>
 
-  <!-- التدريب والتعليم -->
-  <section id="training" class="bg-emerald-50/70 border-y border-emerald-100 py-14 px-4">
-    <div class="max-w-5xl mx-auto flex flex-col md:flex-row items-center justify-between gap-6">
-      <div>
-        <span class="text-xs font-extrabold text-emerald-800 bg-emerald-200/70 px-3 py-1 rounded-full">قسم خاص</span>
-        <h3 class="text-2xl font-extrabold text-emerald-950 mt-3 mb-2">خدمات التدريب والتعليم</h3>
-        <p class="text-slate-700 text-sm md:text-base leading-relaxed">
-          دورات وإرشادات عملية في بروتوكولات التعقيم، السلامة المهنية، والاستخدام الآمن للمواد الصديقة للبيئة للفرق والمنشآت.
+  <!-- من نحن / الرؤية / الرسالة -->
+  <section id="about" class="bg-emerald-50/60 border-y border-emerald-100 py-16 px-4">
+    <div class="max-w-6xl mx-auto space-y-8">
+      <div class="text-center max-w-3xl mx-auto">
+        <h3 class="text-3xl font-extrabold text-emerald-950 mb-3">من نحن</h3>
+        <p class="text-slate-700 leading-relaxed">
+          شركة أردنية متخصصة في خدمات التعقيم البيئي، تعقيم الأنظمة المائية، مكافحة العدوى، وتعقيم المنشآت الصحية والصناعية والفندقية والعامة باستخدام حلول علمية وآمنة وصديقة للبيئة.
         </p>
       </div>
-      <a href="#booking" class="shrink-0 bg-emerald-900 hover:bg-emerald-950 text-white font-bold px-6 py-3 rounded-xl transition">
-        طلب برنامج تدريبي
-      </a>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+        <div class="bg-white rounded-2xl p-7 border border-emerald-100 shadow-sm">
+          <h4 class="text-xl font-extrabold text-emerald-900 mb-2">رؤيتنا</h4>
+          <p class="text-slate-600 leading-relaxed">
+            أن تكون شركة الحل الأفضل لخدمات التعقيم المرجع الأول في الأردن والمنطقة في حلول التعقيم البيئي، ومعالجة الأنظمة المائية، ومكافحة العدوى، من خلال الابتكار والجودة والاستدامة.
+          </p>
+        </div>
+        <div class="bg-white rounded-2xl p-7 border border-emerald-100 shadow-sm">
+          <h4 class="text-xl font-extrabold text-emerald-900 mb-2">رسالتنا</h4>
+          <p class="text-slate-600 leading-relaxed">
+            تقديم حلول علمية متكاملة لحماية صحة الإنسان والبيئة باستخدام أحدث التقنيات والمواد الآمنة، مع الالتزام بالمعايير المحلية والدولية وتحقيق أعلى مستويات رضا العملاء.
+          </p>
+        </div>
+      </div>
+
+      <!-- قيمنا وأهدافنا -->
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+        <div class="bg-white rounded-2xl p-7 border border-emerald-100 shadow-sm">
+          <h4 class="text-xl font-extrabold text-emerald-900 mb-4">قيمنا</h4>
+          <ul class="space-y-2 text-slate-700 font-semibold text-sm">
+            <li>• الجودة والتميز</li>
+            <li>• المصداقية والشفافية</li>
+            <li>• السلامة أولاً</li>
+            <li>• الابتكار والتطوير المستمر</li>
+            <li>• المسؤولية البيئية</li>
+            <li>• الشراكة مع العملاء</li>
+          </ul>
+        </div>
+        <div class="bg-white rounded-2xl p-7 border border-emerald-100 shadow-sm">
+          <h4 class="text-xl font-extrabold text-emerald-900 mb-4">أهداف الشركة</h4>
+          <ol class="space-y-2 text-slate-700 font-semibold text-sm list-decimal list-inside">
+            <li>تقديم خدمات تعقيم عالية الجودة.</li>
+            <li>حماية الأنظمة المائية من التلوث الميكروبي.</li>
+            <li>دعم برامج مكافحة العدوى في المنشآت الصحية.</li>
+            <li>بناء شراكات طويلة الأمد مع العملاء.</li>
+            <li>التطوير المستمر للكفاءات والتقنيات.</li>
+            <li>توفير حلول صديقة للبيئة.</li>
+          </ol>
+        </div>
+      </div>
     </div>
   </section>
 
-  <!-- نموذج الحجز -->
-  <section id="booking" class="max-w-3xl mx-auto px-4 py-16">
-    <div class="bg-white rounded-3xl p-8 border border-emerald-100 shadow-sm">
-      <h3 class="text-2xl font-extrabold text-emerald-950 text-center mb-2">احجز خدمة أو تدريباً</h3>
-      <p class="text-sm text-slate-600 text-center mb-7">سيتم إرسال تفاصيل الطلب مباشرة عبر واتساب</p>
+  <!-- مسؤوليتنا والتزامنا -->
+  <section class="max-w-6xl mx-auto px-4 py-16">
+    <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
+      <div class="lg:col-span-2 bg-white rounded-2xl p-8 border border-emerald-100 shadow-sm">
+        <h3 class="text-2xl font-extrabold text-emerald-950 mb-3">مسؤوليتنا</h3>
+        <p class="text-slate-700 text-sm md:text-base leading-loose">
+          نؤمن بأن التعقيم الفعّال لا يقتصر على استخدام المواد والمعدات، بل يعتمد على المعرفة العلمية، والتخطيط السليم، والالتزام بالمعايير المهنية، والمتابعة المستمرة. ولذلك نحرص على تقديم حلول تحقق الوقاية قبل العلاج، وتحافظ على صحة الإنسان وسلامة البيئة، مع مراعاة طبيعة كل منشأة ومتطلباتها التشغيلية والصحية، <strong>فمسؤوليتنا صحتكم</strong>.
+        </p>
+      </div>
+      <div class="bg-emerald-900 text-white rounded-2xl p-8 shadow-sm">
+        <h3 class="text-2xl font-extrabold text-amber-300 mb-3">التزامنا تجاه عملائنا</h3>
+        <p class="text-emerald-100 text-sm leading-loose">
+          تلتزم شركة الحل الأفضل لخدمات التعقيم ببناء علاقات طويلة الأمد مع عملائها من خلال تقديم خدمات موثوقة تحقق أعلى مستويات الجودة والسلامة، مع توفير الدعم الفني والاستشارات والمتابعة المستمرة لضمان استدامة النتائج وتحقيق أفضل مستويات الأداء.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- الخدمات الرئيسية -->
+  <section id="services" class="bg-white border-y border-emerald-100 py-16 px-4">
+    <div class="max-w-6xl mx-auto">
+      <div class="text-center mb-12">
+        <h3 class="text-3xl font-extrabold text-emerald-950 mb-2">الخدمات الرئيسية</h3>
+        <p class="text-slate-600">حلول علمية متكاملة لحماية المنشآت والمياه والبيئة</p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
+        <div class="p-5 rounded-2xl bg-stone-50 border border-emerald-100 font-bold text-emerald-950 text-sm">01. التعقيم البيئي المتكامل.</div>
+        <div class="p-5 rounded-2xl bg-stone-50 border border-emerald-100 font-bold text-emerald-950 text-sm">02. تعقيم ومعالجة الأنظمة المائية (الآبار والخزانات).</div>
+        <div class="p-5 rounded-2xl bg-stone-50 border border-emerald-100 font-bold text-emerald-950 text-sm">03. مكافحة بكتيريا الليجيونيلا والمشاكل الجرثومية والسيطرة عليها في المنشآت.</div>
+        <div class="p-5 rounded-2xl bg-stone-50 border border-emerald-100 font-bold text-emerald-950 text-sm">04. مكافحة العدوى.</div>
+        <div class="p-5 rounded-2xl bg-stone-50 border border-emerald-100 font-bold text-emerald-950 text-sm">05. تعقيم أنظمة التكييف والهواء والأسطح.</div>
+        <div class="p-5 rounded-2xl bg-stone-50 border border-emerald-100 font-bold text-emerald-950 text-sm">06. معالجة الروائح غير المرغوب فيها في جميع المنشآت.</div>
+        <div class="p-5 rounded-2xl bg-stone-50 border border-emerald-100 font-bold text-emerald-950 text-sm">07. الاستشارات والتدريب والتعليم في كل ما يتعلق بالتعقيم وضبط العدوى والنظافة.</div>
+        <div class="p-5 rounded-2xl bg-stone-50 border border-emerald-100 font-bold text-emerald-950 text-sm">08. إعداد خطط وبرامج التعقيم.</div>
+        <div class="p-5 rounded-2xl bg-stone-50 border border-emerald-100 font-bold text-emerald-950 text-sm">09. وضع الحلول المناسبة حسب نوع المؤسسة فيما يتعلق بالسيطرة الجرثومية والحلول البيئية.</div>
+        <div class="p-5 rounded-2xl bg-stone-50 border border-emerald-100 font-bold text-emerald-950 text-sm md:col-span-2 lg:col-span-3">10. مكافحة نواقل المرض من حشرات وقوارض والآفات الضارة بطرق متكاملة.</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- القطاعات المعنية -->
+  <section id="sectors" class="max-w-6xl mx-auto px-4 py-16">
+    <div class="text-center mb-12">
+      <h3 class="text-3xl font-extrabold text-emerald-950 mb-2">القطاعات المعنية بخدماتنا</h3>
+      <p class="text-slate-600">نلبي احتياجات مختلف القطاعات مع مراعاة طبيعة كل منشأة</p>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+      <!-- 1 -->
+      <div class="bg-white rounded-2xl p-6 border border-emerald-100 shadow-sm">
+        <h4 class="text-lg font-extrabold text-emerald-900 mb-3">أولاً: القطاع الصحي</h4>
+        <ul class="space-y-1.5 text-sm text-slate-700">
+          <li>✓ المستشفيات الحكومية والخاصة</li>
+          <li>✓ المراكز الطبية المتخصصة</li>
+          <li>✓ العيادات الطبية وعيادات الأسنان</li>
+          <li>✓ المختبرات الطبية</li>
+          <li>✓ مراكز غسيل الكلى</li>
+          <li>✓ بنوك الدم</li>
+          <li>✓ مراكز التأهيل والعلاج الطبيعي</li>
+          <li>✓ دور رعاية كبار السن</li>
+        </ul>
+      </div>
+
+      <!-- 2 -->
+      <div class="bg-white rounded-2xl p-6 border border-emerald-100 shadow-sm">
+        <h4 class="text-lg font-extrabold text-emerald-900 mb-3">ثانياً: القطاع الصناعي</h4>
+        <ul class="space-y-1.5 text-sm text-slate-700">
+          <li>✓ مصانع الأغذية والمشروبات</li>
+          <li>✓ مصانع الأدوية</li>
+          <li>✓ مصانع الألبسة والنسيج</li>
+          <li>✓ مصانع البلاستيك والكيماويات</li>
+          <li>✓ مصانع التعبئة والتغليف</li>
+          <li>✓ المصانع الهندسية والإنتاجية</li>
+          <li>✓ المناجم وأماكن إنتاج النفط وتكريره</li>
+        </ul>
+      </div>
+
+      <!-- 3 -->
+      <div class="bg-white rounded-2xl p-6 border border-emerald-100 shadow-sm">
+        <h4 class="text-lg font-extrabold text-emerald-900 mb-3">ثالثاً: القطاع الفندقي والسياحي</h4>
+        <ul class="space-y-1.5 text-sm text-slate-700">
+          <li>✓ الفنادق والمنتجعات</li>
+          <li>✓ الشقق الفندقية</li>
+          <li>✓ المطاعم والمطابخ المركزية</li>
+          <li>✓ النوادي الصحية والمسابح</li>
+          <li>✓ القرى السياحية</li>
+          <li>✓ المزارع الترويحية</li>
+        </ul>
+      </div>
+
+      <!-- 4 -->
+      <div class="bg-white rounded-2xl p-6 border border-emerald-100 shadow-sm">
+        <h4 class="text-lg font-extrabold text-emerald-900 mb-3">رابعاً: القطاع التعليمي</h4>
+        <ul class="space-y-1.5 text-sm text-slate-700">
+          <li>✓ المدارس</li>
+          <li>✓ الجامعات</li>
+          <li>✓ دور الحضانة</li>
+          <li>✓ مراكز التدريب</li>
+          <li>✓ المعاهد</li>
+        </ul>
+      </div>
+
+      <!-- 5 -->
+      <div class="bg-white rounded-2xl p-6 border border-emerald-100 shadow-sm">
+        <h4 class="text-lg font-extrabold text-emerald-900 mb-3">خامساً: القطاع الحكومي</h4>
+        <ul class="space-y-1.5 text-sm text-slate-700">
+          <li>✓ الوزارات</li>
+          <li>✓ البلديات</li>
+          <li>✓ الدوائر الحكومية</li>
+          <li>✓ المؤسسات العامة</li>
+        </ul>
+      </div>
+
+      <!-- 6 -->
+      <div class="bg-white rounded-2xl p-6 border border-emerald-100 shadow-sm">
+        <h4 class="text-lg font-extrabold text-emerald-900 mb-3">سادساً: المرافق الخدمية والتجارية</h4>
+        <ul class="space-y-1.5 text-sm text-slate-700">
+          <li>✓ المولات والأسواق التجارية</li>
+          <li>✓ الأبراج الإدارية والمكاتب</li>
+          <li>✓ البنوك</li>
+          <li>✓ شركات التأمين</li>
+        </ul>
+      </div>
+
+      <!-- 7 -->
+      <div class="bg-white rounded-2xl p-6 border border-emerald-100 shadow-sm md:col-span-2 lg:col-span-3">
+        <h4 class="text-lg font-extrabold text-emerald-900 mb-3">سابعاً: القطاع السكني</h4>
+        <ul class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-2 text-sm text-slate-700">
+          <li>✓ المجمعات السكنية والمجمعات المغلقة</li>
+          <li>✓ المنازل السكنية والقصور والفلل</li>
+          <li>✓ خزانات المياه الرئيسية والفرعية والمسابح المنزلية</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- نموذج الحجز والتواصل -->
+  <section id="booking" class="bg-emerald-50/70 border-t border-emerald-100 py-16 px-4">
+    <div class="max-w-3xl mx-auto bg-white rounded-3xl p-8 border border-emerald-100 shadow-sm">
+      <h3 class="text-2xl font-extrabold text-emerald-950 text-center mb-2">معلومات التواصل وطلب الخدمة</h3>
+      <p class="text-sm text-slate-600 text-center mb-7">
+        واتساب مباشر: <a href="https://wa.me/962791557481" class="font-bold text-emerald-800" dir="ltr">+962 7 9155 7481</a>
+      </p>
 
       <form id="bookingForm" class="space-y-4">
         <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
@@ -136,17 +295,20 @@
         <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
           <select id="service" required
             class="w-full rounded-xl border border-slate-200 px-4 py-3 text-sm bg-white focus:outline-none focus:ring-2 focus:ring-emerald-600">
-            <option value="تعقيم الأسطح">تعقيم الأسطح</option>
-            <option value="تعقيم مياه الآبار">تعقيم مياه الآبار</option>
-            <option value="تعقيم خزانات المياه">تعقيم خزانات المياه</option>
-            <option value="تعقيم البيوت والغرف">تعقيم البيوت والغرف</option>
-            <option value="خدمات التدريب والتعليم">خدمات التدريب والتعليم</option>
-            <option value="باقة شاملة">باقة شاملة</option>
+            <option value="التعقيم البيئي المتكامل">التعقيم البيئي المتكامل</option>
+            <option value="تعقيم ومعالجة الأنظمة المائية">تعقيم ومعالجة الأنظمة المائية</option>
+            <option value="مكافحة بكتيريا الليجيونيلا">مكافحة بكتيريا الليجيونيلا</option>
+            <option value="مكافحة العدوى">مكافحة العدوى</option>
+            <option value="تعقيم أنظمة التكييف والهواء والأسطح">تعقيم أنظمة التكييف والهواء والأسطح</option>
+            <option value="معالجة الروائح غير المرغوب فيها">معالجة الروائح غير المرغوب فيها</option>
+            <option value="الاستشارات والتدريب والتعليم">الاستشارات والتدريب والتعليم</option>
+            <option value="إعداد خطط وبرامج التعقيم">إعداد خطط وبرامج التعقيم</option>
+            <option value="مكافحة نواقل المرض والآفات">مكافحة نواقل المرض والآفات</option>
           </select>
-          <input type="text" id="area" required placeholder="المنطقة / المدينة"
+          <input type="text" id="area" required placeholder="المنطقة / المدينة / اسم المنشأة"
             class="w-full rounded-xl border border-slate-200 px-4 py-3 text-sm focus:outline-none focus:ring-2 focus:ring-emerald-600">
         </div>
-        <textarea id="notes" rows="3" placeholder="تفاصيل إضافية (الحجم، عدد الغرف، أو الموعد)"
+        <textarea id="notes" rows="3" placeholder="تفاصيل إضافية عن المنشأة أو الخدمة المطلوبة"
           class="w-full rounded-xl border border-slate-200 px-4 py-3 text-sm focus:outline-none focus:ring-2 focus:ring-emerald-600"></textarea>
         <button type="submit" class="w-full bg-emerald-800 hover:bg-emerald-900 text-white font-bold py-3.5 rounded-xl transition">
           إرسال الطلب عبر واتساب
@@ -155,11 +317,24 @@
     </div>
   </section>
 
-  <!-- التذييل -->
-  <footer class="bg-emerald-950 text-emerald-100 py-8 px-4 text-center">
-    <p class="font-bold text-white">الحل الأفضل لخدمات التعقيم • The Best Solution For Sterilization Services</p>
-    <p class="text-xs text-emerald-300 mt-1">نستخدم مواد صديقة للبيئة - تأثير عالٍ، وخدمات التدريب والتعليم</p>
+  <!-- الكلمة الختامية والتذييل -->
+  <footer class="bg-emerald-950 text-emerald-100 py-12 px-4">
+    <div class="max-w-4xl mx-auto text-center space-y-4">
+      <h4 class="text-xl font-extrabold text-amber-300">كلمة ختامية</h4>
+      <p class="text-sm leading-loose text-emerald-100">
+        في شركة الحل الأفضل لخدمات التعقيم نؤمن بأن الجودة ليست خيارًا، بل التزام، وأن حماية صحة الإنسان وسلامة البيئة مسؤولية تتطلب الخبرة والاحترافية والابتكار. ونسعى إلى أن نكون الشريك الموثوق للمنشآت الصحية والصناعية والتجارية والسياحية، من خلال تقديم حلول متكاملة قائمة على أسس علمية، وتقنيات حديثة، وكوادر مؤهلة، وخدمة متميزة تحقق أعلى مستويات رضا العملاء. إن ثقة عملائنا هي رأس مالنا الحقيقي، ولذلك نواصل تطوير خدماتنا باستمرار لنكون دائمًا الحل الأفضل في مجال التعقيم البيئي ومعالجة الأنظمة المائية ومكافحة العدوى.
+      </p>
+      <div class="pt-4 border-t border-emerald-800 text-xs text-emerald-300">
+        الحل الأفضل لخدمات التعقيم • The Best Solution For Sterilization Services • واتساب: +962 7 9155 7481
+      </div>
+    </div>
   </footer>
+
+  <!-- زر واتساب عائم -->
+  <a href="https://wa.me/962791557481" target="_blank" aria-label="تواصل عبر واتساب"
+    class="fixed bottom-5 left-5 bg-emerald-500 hover:bg-emerald-600 text-white font-bold px-5 py-3 rounded-full shadow-xl z-50 transition">
+    واتساب
+  </a>
 
   <script>
     document.getElementById('bookingForm').addEventListener('submit', function(e) {
@@ -174,7 +349,7 @@
         `الاسم: ${encodeURIComponent(name)}%0A` +
         `الهاتف: ${encodeURIComponent(phone)}%0A` +
         `الخدمة: ${encodeURIComponent(service)}%0A` +
-        `المنطقة: ${encodeURIComponent(area)}%0A` +
+        `المنطقة / المنشأة: ${encodeURIComponent(area)}%0A` +
         (notes ? `ملاحظات: ${encodeURIComponent(notes)}` : '');
 
       window.open(`https://wa.me/962791557481?text=${text}`, '_blank');
