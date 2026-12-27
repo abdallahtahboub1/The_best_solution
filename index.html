@@ -278,24 +278,51 @@
           <input type="tel" id="phone" required placeholder="رقم الهاتف"
             class="w-full rounded-xl border border-slate-200 px-4 py-3 text-sm focus:outline-none focus:ring-2 focus:ring-emerald-600">
         </div>
+
+        <select id="service" required
+          class="w-full rounded-xl border border-slate-200 px-4 py-3 text-sm bg-white focus:outline-none focus:ring-2 focus:ring-emerald-600">
+          <option value="" disabled selected>اختر الخدمة المطلوبة</option>
+          <option value="التعقيم البيئي المتكامل">التعقيم البيئي المتكامل</option>
+          <option value="تعقيم ومعالجة الأنظمة المائية">تعقيم ومعالجة الأنظمة المائية</option>
+          <option value="مكافحة بكتيريا الليجيونيلا">مكافحة بكتيريا الليجيونيلا</option>
+          <option value="مكافحة العدوى">مكافحة العدوى</option>
+          <option value="تعقيم أنظمة التكييف والهواء والأسطح">تعقيم أنظمة التكييف والهواء والأسطح</option>
+          <option value="معالجة الروائح غير المرغوب فيها">معالجة الروائح غير المرغوب فيها</option>
+          <option value="الاستشارات والتدريب والتعليم">الاستشارات والتدريب والتعليم</option>
+          <option value="إعداد خطط وبرامج التعقيم">إعداد خطط وبرامج التعقيم</option>
+          <option value="مكافحة نواقل المرض والآفات">مكافحة نواقل المرض والآفات</option>
+        </select>
+
         <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
-          <select id="service" required
+          <select id="governorate" required
             class="w-full rounded-xl border border-slate-200 px-4 py-3 text-sm bg-white focus:outline-none focus:ring-2 focus:ring-emerald-600">
-            <option value="التعقيم البيئي المتكامل">التعقيم البيئي المتكامل</option>
-            <option value="تعقيم ومعالجة الأنظمة المائية">تعقيم ومعالجة الأنظمة المائية</option>
-            <option value="مكافحة بكتيريا الليجيونيلا">مكافحة بكتيريا الليجيونيلا</option>
-            <option value="مكافحة العدوى">مكافحة العدوى</option>
-            <option value="تعقيم أنظمة التكييف والهواء والأسطح">تعقيم أنظمة التكييف والهواء والأسطح</option>
-            <option value="معالجة الروائح غير المرغوب فيها">معالجة الروائح غير المرغوب فيها</option>
-            <option value="الاستشارات والتدريب والتعليم">الاستشارات والتدريب والتعليم</option>
-            <option value="إعداد خطط وبرامج التعقيم">إعداد خطط وبرامج التعقيم</option>
-            <option value="مكافحة نواقل المرض والآفات">مكافحة نواقل المرض والآفات</option>
+            <option value="" disabled selected>اختر المنطقة (المحافظة)</option>
+            <option value="عمّان">عمّان</option>
+            <option value="إربد">إربد</option>
+            <option value="الزرقاء">الزرقاء</option>
+            <option value="البلقاء">البلقاء</option>
+            <option value="المفرق">المفرق</option>
+            <option value="الكرك">الكرك</option>
+            <option value="الطفيلة">الطفيلة</option>
+            <option value="معان">معان</option>
+            <option value="العقبة">العقبة</option>
+            <option value="جرش">جرش</option>
+            <option value="عجلون">عجلون</option>
+            <option value="مأدبا">مأدبا</option>
           </select>
-          <input type="text" id="area" required placeholder="المنطقة / المدينة / اسم المنشأة"
-            class="w-full rounded-xl border border-slate-200 px-4 py-3 text-sm focus:outline-none focus:ring-2 focus:ring-emerald-600">
+
+          <select id="district" required disabled
+            class="w-full rounded-xl border border-slate-200 px-4 py-3 text-sm bg-white focus:outline-none focus:ring-2 focus:ring-emerald-600 disabled:bg-slate-100 disabled:text-slate-400">
+            <option value="" disabled selected>اختر المدينة (اللواء)</option>
+          </select>
         </div>
+
+        <input type="text" id="facility" required placeholder="اسم المنشأة (مثال: مستشفى، فندق، مصنع، منزل)"
+          class="w-full rounded-xl border border-slate-200 px-4 py-3 text-sm focus:outline-none focus:ring-2 focus:ring-emerald-600">
+
         <textarea id="notes" rows="3" placeholder="تفاصيل إضافية عن المنشأة أو الخدمة المطلوبة"
           class="w-full rounded-xl border border-slate-200 px-4 py-3 text-sm focus:outline-none focus:ring-2 focus:ring-emerald-600"></textarea>
+
         <button type="submit" class="w-full bg-emerald-800 hover:bg-emerald-900 text-white font-bold py-3.5 rounded-xl transition">
           إرسال الطلب عبر واتساب
         </button>
@@ -323,19 +350,55 @@
   </a>
 
   <script>
+    const districtsByGov = {
+      'عمّان': ['قصبة عمّان', 'ماركا', 'القويسمة', 'الجامعة', 'وادي السير', 'سحاب', 'الجيزة', 'الموقر', 'ناعور'],
+      'إربد': ['قصبة إربد', 'بني عبيد', 'المزار الشمالي', 'الرمثا', 'بني كنانة', 'الكورة', 'الأغوار الشمالية', 'الطيبة', 'الوسطية'],
+      'الزرقاء': ['قصبة الزرقاء', 'الرصيفة', 'الهاشمية'],
+      'البلقاء': ['قصبة السلط', 'الشونة الجنوبية', 'دير علا', 'عين الباشا', 'ماحص والفحيص'],
+      'المفرق': ['قصبة المفرق', 'البادية الشمالية', 'البادية الشمالية الغربية', 'الرويشد'],
+      'الكرك': ['قصبة الكرك', 'القصر', 'المزار الجنوبي', 'الأغوار الجنوبية', 'عي', 'فقوع', 'القطرانة'],
+      'الطفيلة': ['قصبة الطفيلة', 'بصيرا', 'الحسا'],
+      'معان': ['قصبة معان', 'البتراء', 'الشوبك', 'الحسينية'],
+      'العقبة': ['قصبة العقبة', 'القويرة'],
+      'جرش': ['قصبة جرش'],
+      'عجلون': ['قصبة عجلون', 'كفرنجة'],
+      'مأدبا': ['قصبة مأدبا', 'ذيبان']
+    };
+
+    const govSelect = document.getElementById('governorate');
+    const districtSelect = document.getElementById('district');
+
+    govSelect.addEventListener('change', function() {
+      const selectedGov = this.value;
+      const districts = districtsByGov[selectedGov] || [];
+
+      districtSelect.innerHTML = '<option value="" disabled selected>اختر المدينة (اللواء)</option>';
+      districts.forEach(function(d) {
+        const opt = document.createElement('option');
+        opt.value = d;
+        opt.textContent = d;
+        districtSelect.appendChild(opt);
+      });
+      districtSelect.disabled = districts.length === 0;
+    });
+
     document.getElementById('bookingForm').addEventListener('submit', function(e) {
       e.preventDefault();
       const name = document.getElementById('name').value.trim();
       const phone = document.getElementById('phone').value.trim();
       const service = document.getElementById('service').value;
-      const area = document.getElementById('area').value.trim();
+      const governorate = document.getElementById('governorate').value;
+      const district = document.getElementById('district').value;
+      const facility = document.getElementById('facility').value.trim();
       const notes = document.getElementById('notes').value.trim();
 
       const text = `مرحباً، طلب من موقع الحل الأفضل لخدمات التعقيم:%0A` +
         `الاسم: ${encodeURIComponent(name)}%0A` +
         `الهاتف: ${encodeURIComponent(phone)}%0A` +
         `الخدمة: ${encodeURIComponent(service)}%0A` +
-        `المنطقة / المنشأة: ${encodeURIComponent(area)}%0A` +
+        `المنطقة (المحافظة): ${encodeURIComponent(governorate)}%0A` +
+        `المدينة (اللواء): ${encodeURIComponent(district)}%0A` +
+        `اسم المنشأة: ${encodeURIComponent(facility)}%0A` +
         (notes ? `ملاحظات: ${encodeURIComponent(notes)}` : '');
 
       window.open(`https://wa.me/962791573004?text=${text}`, '_blank');
