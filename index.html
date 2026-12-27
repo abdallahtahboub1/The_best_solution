@@ -293,7 +293,7 @@
           <option value="مكافحة نواقل المرض والآفات">مكافحة نواقل المرض والآفات</option>
         </select>
 
-        <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
           <select id="governorate" required
             class="w-full rounded-xl border border-slate-200 px-4 py-3 text-sm bg-white focus:outline-none focus:ring-2 focus:ring-emerald-600">
             <option value="" disabled selected>اختر المنطقة (المحافظة)</option>
@@ -315,7 +315,15 @@
             class="w-full rounded-xl border border-slate-200 px-4 py-3 text-sm bg-white focus:outline-none focus:ring-2 focus:ring-emerald-600 disabled:bg-slate-100 disabled:text-slate-400">
             <option value="" disabled selected>اختر المدينة (اللواء)</option>
           </select>
+
+          <select id="neighborhood" required disabled
+            class="w-full rounded-xl border border-slate-200 px-4 py-3 text-sm bg-white focus:outline-none focus:ring-2 focus:ring-emerald-600 disabled:bg-slate-100 disabled:text-slate-400">
+            <option value="" disabled selected>اختر الحي / المنطقة</option>
+          </select>
         </div>
+
+        <input type="text" id="customNeighborhood" placeholder="اكتب اسم الحي إذا لم يكن في القائمة"
+          class="hidden w-full rounded-xl border border-slate-200 px-4 py-3 text-sm focus:outline-none focus:ring-2 focus:ring-emerald-600">
 
         <input type="text" id="facility" required placeholder="اسم المنشأة (مثال: مستشفى، فندق، مصنع، منزل)"
           class="w-full rounded-xl border border-slate-200 px-4 py-3 text-sm focus:outline-none focus:ring-2 focus:ring-emerald-600">
@@ -350,28 +358,91 @@
   </a>
 
   <script>
-    const districtsByGov = {
-      'عمّان': ['قصبة عمّان', 'ماركا', 'القويسمة', 'الجامعة', 'وادي السير', 'سحاب', 'الجيزة', 'الموقر', 'ناعور'],
-      'إربد': ['قصبة إربد', 'بني عبيد', 'المزار الشمالي', 'الرمثا', 'بني كنانة', 'الكورة', 'الأغوار الشمالية', 'الطيبة', 'الوسطية'],
-      'الزرقاء': ['قصبة الزرقاء', 'الرصيفة', 'الهاشمية'],
-      'البلقاء': ['قصبة السلط', 'الشونة الجنوبية', 'دير علا', 'عين الباشا', 'ماحص والفحيص'],
-      'المفرق': ['قصبة المفرق', 'البادية الشمالية', 'البادية الشمالية الغربية', 'الرويشد'],
-      'الكرك': ['قصبة الكرك', 'القصر', 'المزار الجنوبي', 'الأغوار الجنوبية', 'عي', 'فقوع', 'القطرانة'],
-      'الطفيلة': ['قصبة الطفيلة', 'بصيرا', 'الحسا'],
-      'معان': ['قصبة معان', 'البتراء', 'الشوبك', 'الحسينية'],
-      'العقبة': ['قصبة العقبة', 'القويرة'],
-      'جرش': ['قصبة جرش'],
-      'عجلون': ['قصبة عجلون', 'كفرنجة'],
-      'مأدبا': ['قصبة مأدبا', 'ذيبان']
+    const areasByGov = {
+      'عمّان': {
+        'قصبة عمّان': ['العبدلي', 'وسط البلد', 'جبل الحسين', 'جبل اللويبدة', 'جبل عمان', 'الهاشمي الشمالي', 'الهاشمي الجنوبي', 'جبل النزهة', 'أخرى'],
+        'ماركا': ['طبربور', 'ماركا الشمالية', 'ماركا الجنوبية', 'أبو عليا', 'المطار', 'أخرى'],
+        'القويسمة': ['القويسمة', 'أبو علندا', 'الجويدة', 'أخرى'],
+        'الجامعة': ['الجبيهة', 'أبو نصير', 'شفا بدران', 'تلاع العلي', 'خلدا', 'أم السماق', 'أخرى'],
+        'وادي السير': ['وادي السير', 'الصويفية', 'عبدون', 'أم أذينة', 'بيادر وادي السير', 'مرج الحمام', 'بدر الجديدة', 'أخرى'],
+        'سحاب': ['سحاب', 'أخرى'],
+        'الجيزة': ['الجيزة', 'أخرى'],
+        'الموقر': ['الموقر', 'أخرى'],
+        'ناعور': ['ناعور', 'أخرى']
+      },
+      'إربد': {
+        'قصبة إربد': ['حي التل', 'الرابية', 'الحصن', 'أخرى'],
+        'بني عبيد': ['الصريح', 'إيدون', 'أخرى'],
+        'المزار الشمالي': ['المزار الشمالي', 'أخرى'],
+        'الرمثا': ['الرمثا', 'أخرى'],
+        'بني كنانة': ['سما الروسان', 'أخرى'],
+        'الكورة': ['دير أبي سعيد', 'أخرى'],
+        'الأغوار الشمالية': ['الشونة الشمالية', 'أخرى'],
+        'الطيبة': ['الطيبة', 'أخرى'],
+        'الوسطية': ['كفر أسد', 'أخرى']
+      },
+      'الزرقاء': {
+        'قصبة الزرقاء': ['الزرقاء الجديدة', 'حي معصوم', 'الغويرية', 'أخرى'],
+        'الرصيفة': ['الرصيفة', 'أخرى'],
+        'الهاشمية': ['الهاشمية', 'أخرى']
+      },
+      'البلقاء': {
+        'قصبة السلط': ['السلط', 'أخرى'],
+        'الشونة الجنوبية': ['الشونة الجنوبية', 'أخرى'],
+        'دير علا': ['دير علا', 'أخرى'],
+        'عين الباشا': ['عين الباشا', 'أخرى'],
+        'ماحص والفحيص': ['ماحص', 'الفحيص', 'أخرى']
+      },
+      'المفرق': {
+        'قصبة المفرق': ['المفرق', 'أخرى'],
+        'البادية الشمالية': ['أم الجمال', 'أخرى'],
+        'البادية الشمالية الغربية': ['الرحاب', 'أخرى'],
+        'الرويشد': ['الرويشد', 'أخرى']
+      },
+      'الكرك': {
+        'قصبة الكرك': ['الكرك', 'أخرى'],
+        'القصر': ['القصر', 'أخرى'],
+        'المزار الجنوبي': ['مؤتة', 'أخرى'],
+        'الأغوار الجنوبية': ['غور الصافي', 'أخرى'],
+        'عي': ['عي', 'أخرى'],
+        'فقوع': ['فقوع', 'أخرى'],
+        'القطرانة': ['القطرانة', 'أخرى']
+      },
+      'الطفيلة': {
+        'قصبة الطفيلة': ['الطفيلة', 'أخرى'],
+        'بصيرا': ['بصيرا', 'أخرى'],
+        'الحسا': ['الحسا', 'أخرى']
+      },
+      'معان': {
+        'قصبة معان': ['معان', 'أخرى'],
+        'البتراء': ['وادي موسى', 'أخرى'],
+        'الشوبك': ['الشوبك', 'أخرى'],
+        'الحسينية': ['الحسينية', 'أخرى']
+      },
+      'العقبة': {
+        'قصبة العقبة': ['العقبة', 'أخرى'],
+        'القويرة': ['القويرة', 'أخرى']
+      },
+      'جرش': {
+        'قصبة جرش': ['جرش', 'أخرى']
+      },
+      'عجلون': {
+        'قصبة عجلون': ['عجلون', 'أخرى'],
+        'كفرنجة': ['كفرنجة', 'أخرى']
+      },
+      'مأدبا': {
+        'قصبة مأدبا': ['مأدبا', 'أخرى'],
+        'ذيبان': ['ذيبان', 'أخرى']
+      }
     };
 
     const govSelect = document.getElementById('governorate');
     const districtSelect = document.getElementById('district');
+    const neighborhoodSelect = document.getElementById('neighborhood');
+    const customNeighborhoodInput = document.getElementById('customNeighborhood');
 
     govSelect.addEventListener('change', function() {
-      const selectedGov = this.value;
-      const districts = districtsByGov[selectedGov] || [];
-
+      const districts = Object.keys(areasByGov[this.value] || {});
       districtSelect.innerHTML = '<option value="" disabled selected>اختر المدينة (اللواء)</option>';
       districts.forEach(function(d) {
         const opt = document.createElement('option');
@@ -380,6 +451,31 @@
         districtSelect.appendChild(opt);
       });
       districtSelect.disabled = districts.length === 0;
+
+      neighborhoodSelect.innerHTML = '<option value="" disabled selected>اختر الحي / المنطقة</option>';
+      neighborhoodSelect.disabled = true;
+      customNeighborhoodInput.classList.add('hidden');
+      customNeighborhoodInput.required = false;
+    });
+
+    districtSelect.addEventListener('change', function() {
+      const neighborhoods = (areasByGov[govSelect.value] && areasByGov[govSelect.value][this.value]) || [];
+      neighborhoodSelect.innerHTML = '<option value="" disabled selected>اختر الحي / المنطقة</option>';
+      neighborhoods.forEach(function(n) {
+        const opt = document.createElement('option');
+        opt.value = n;
+        opt.textContent = n;
+        neighborhoodSelect.appendChild(opt);
+      });
+      neighborhoodSelect.disabled = neighborhoods.length === 0;
+      customNeighborhoodInput.classList.add('hidden');
+      customNeighborhoodInput.required = false;
+    });
+
+    neighborhoodSelect.addEventListener('change', function() {
+      const isOther = this.value === 'أخرى';
+      customNeighborhoodInput.classList.toggle('hidden', !isOther);
+      customNeighborhoodInput.required = isOther;
     });
 
     document.getElementById('bookingForm').addEventListener('submit', function(e) {
@@ -387,8 +483,11 @@
       const name = document.getElementById('name').value.trim();
       const phone = document.getElementById('phone').value.trim();
       const service = document.getElementById('service').value;
-      const governorate = document.getElementById('governorate').value;
-      const district = document.getElementById('district').value;
+      const governorate = govSelect.value;
+      const district = districtSelect.value;
+      const neighborhood = neighborhoodSelect.value === 'أخرى'
+        ? customNeighborhoodInput.value.trim()
+        : neighborhoodSelect.value;
       const facility = document.getElementById('facility').value.trim();
       const notes = document.getElementById('notes').value.trim();
 
@@ -398,6 +497,7 @@
         `الخدمة: ${encodeURIComponent(service)}%0A` +
         `المنطقة (المحافظة): ${encodeURIComponent(governorate)}%0A` +
         `المدينة (اللواء): ${encodeURIComponent(district)}%0A` +
+        `الحي / المنطقة: ${encodeURIComponent(neighborhood)}%0A` +
         `اسم المنشأة: ${encodeURIComponent(facility)}%0A` +
         (notes ? `ملاحظات: ${encodeURIComponent(notes)}` : '');
 
